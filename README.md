@@ -1,25 +1,21 @@
-<div align="center">
+# IoT-Enabled AI-Powered Smart Apparel Design, Production and Consumer Experience System
 
-  <img src="https://img.shields.io/badge/AI-Powered-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/IoT-Enabled-green?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Industry-4.0-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Textile-Innovation-purple?style=for-the-badge" />
+![AI Powered](https://img.shields.io/badge/AI-Powered-blue?style=for-the-badge)
+![IoT Enabled](https://img.shields.io/badge/IoT-Enabled-green?style=for-the-badge)
+![Industry 4.0](https://img.shields.io/badge/Industry-4.0-orange?style=for-the-badge)
+![Textile Innovation](https://img.shields.io/badge/Textile-Innovation-purple?style=for-the-badge)
 
-  <h3>Connecting Textile Manufacturing with AI, IoT and Intelligent Automation</h3>
+**Connecting Textile Manufacturing with AI, IoT and Intelligent Automation**
 
-  <p>
-    An integrated digital platform for textile manufacturers, buyers, designers and consumers.
-  </p>
+An integrated digital platform for textile manufacturers, buyers, designers and consumers.
 
-  <img src="https://img.shields.io/badge/Status-In%20Development-yellow?style=flat-square" />
-  <img src="https://img.shields.io/badge/Domain-Textile%20Technology-8A2BE2?style=flat-square" />
-  <img src="https://img.shields.io/badge/Team-MindSparks-blue?style=flat-square" />
-
-</div>
+![Status](https://img.shields.io/badge/Status-In_Development-yellow?style=flat-square)
+![Domain](https://img.shields.io/badge/Domain-Textile_Technology-8A2BE2?style=flat-square)
+![Team](https://img.shields.io/badge/Team-MindSparks-blue?style=flat-square)
 
 ---
 
-## Problem Statement
+## 1. Problem Statement
 
 The textile and apparel manufacturing industry involves multiple interconnected processes, including fabric sourcing, design customization, material selection, sample approval, production planning, quality inspection and product delivery. However, many small and medium-scale textile manufacturers still depend on manual records, disconnected communication channels and repeated physical visits to buyer companies for presenting fabric samples, collecting feedback and obtaining design approvals.
 
@@ -27,7 +23,7 @@ These fragmented workflows lead to delays in approvals, inefficient coordination
 
 There is a need for an integrated digital platform that connects textile manufacturers, buyers, designers and consumers while combining Artificial Intelligence, Internet of Things (IoT) and computer vision to improve efficiency, collaboration, production monitoring and quality management across the textile value chain.
 
-## Description
+## 2. Description
 
 The **IoT-Enabled AI-Powered Smart Apparel Design, Production and Consumer Experience System** is a centralized web-based platform designed to digitalize and connect textile manufacturing workflows, from fabric discovery and design customization to production monitoring, quality inspection and finished-product delivery.
 
@@ -84,183 +80,92 @@ flowchart TD
     class P,R output
 ```
 
-## Key Features
+## 3. Key Features
 
-\<table> \<tr> \<td width="50%">
+### AI-Powered Design and Discovery
 
-### AI Design Studio
+- **AI Design Studio:** Provides AI-assisted apparel design suggestions, design customization and fabric recommendations based on buyer requirements.
+- **Digital Fabric Explorer:** Enables manufacturers to publish digital fabric catalogs containing fabric images, composition, GSM, specifications, pricing and availability.
+- **Manufacturer Network:** Connects textile manufacturers, buyers, garment companies, designers and exporters through a dedicated business networking and collaboration platform.
 
-AI-assisted apparel design suggestions, design customization and fabric recommendations.
+### Business and Production Management
 
-\</td>
-\<td width="50%">
+- **Sample and Approval Room:** Enables buyers and manufacturers to exchange sample designs, submit modifications, review revisions and approve designs digitally, reducing repeated physical visits.
+- **Quotation and Order Management:** Supports quotation requests, price estimation, order placement, order status tracking and business transactions.
+- **Production Control Tower:** Provides centralized production visibility through machine status, production progress, sensor readings, quality information and alerts.
 
-### Digital Fabric Explorer
+### IoT and Smart Manufacturing
 
-Digital catalogs with fabric images, composition, GSM, pricing and availability.
+- **IoT-Based Machine Monitoring:** Uses ESP32 and connected sensors to monitor machine vibration, temperature and current consumption, enabling real-time machine status monitoring and abnormal-condition alerts.
+- **Smart Inventory Tracking:** Integrates RFID-based fabric inventory tracking to improve material identification and stock movement monitoring.
+- **Environmental Monitoring:** Uses temperature and humidity sensors to monitor textile storage and production environments.
+- **Finished Product Tracking:** Uses QR codes to identify and track finished products during packaging, warehouse storage and dispatch.
 
-\</td>
-\</tr>
-\<tr>
-\<td>
+### AI and Intelligent Analytics
 
-### Manufacturer Network
+- **AI-Based Fabric Defect Detection:** Uses camera-based computer vision to identify fabric defects such as holes, stains, tears and weaving irregularities.
+- **Predictive Analytics:** Applies machine learning to identify abnormal machine behaviour, estimate production delays and support demand forecasting.
+- **Textile Intelligence Assistant:** Uses Retrieval-Augmented Generation (RAG) to answer textile-related queries using manufacturer catalogs, fabric specifications, quality guidelines, certifications and manufacturing documents.
 
-Connects manufacturers, buyers, garment companies, designers and exporters.
+### Consumer Experience
 
-\</td>
-\<td>
-
-### Sample and Approval Room
-
-Digital sample submission, design revisions, feedback and approval management.
-
-\</td>
-\</tr>
-\<tr>
-\<td>
-
-### Quotation and Order Management
-
-Quotation requests, price estimation, order placement and order tracking.
-
-\</td>
-\<td>
-
-### IoT Machine Monitoring
-
-ESP32-based monitoring of vibration, temperature and current consumption.
-
-\</td>
-\</tr>
-\<tr>
-\<td>
-
-### AI Fabric Defect Detection
-
-Camera-based computer vision to identify holes, stains, tears and weaving irregularities.
-
-\</td>
-\<td>
-
-### Smart Inventory Tracking
-
-RFID-based fabric inventory tracking and QR-based finished-product identification.
-
-\</td>
-\</tr>
-\<tr>
-\<td>
-
-### Environmental Monitoring
-
-Temperature and humidity monitoring in textile storage and production environments.
-
-\</td>
-\<td>
-
-### Production Control Tower
-
-Centralized visibility into machine status, production progress, sensor readings and alerts.
-
-\</td>
-\</tr>
-\<tr>
-\<td>
-
-### Predictive Analytics
-
-Machine learning for abnormal-condition detection, production delay prediction and demand forecasting.
-
-\</td>
-\<td>
-
-### Textile Intelligence Assistant
-
-RAG-based assistant for textile catalogs, specifications, certifications and manufacturing documents.
-
-\</td>
-\</tr>
-\</table>
-
-### Additional Capabilities
-
-- **Consumer Marketplace:** Enables finished apparel products to reach consumers through a B2C platform.
+- **Consumer Marketplace:** Provides a B2C platform where finished apparel products can be showcased and made available to consumers.
 - **Business Collaboration:** Supports communication and collaboration between textile industry stakeholders.
 - **Product Traceability:** Tracks materials and finished products across manufacturing and dispatch stages.
 
-## Technologies Used
+## 4. Technologies Used
 
-\<div align="center">
+| Category | Technologies |
+|---|---|
+| Frontend | React.js, Tailwind CSS, Recharts |
+| Backend | Python, FastAPI |
+| Database | PostgreSQL |
+| Machine Learning | Python, Scikit-learn, TensorFlow / PyTorch |
+| Generative AI and RAG | Large Language Models, LangChain, Vector Database |
+| Computer Vision | OpenCV, YOLO / CNN |
+| IoT Hardware | ESP32, Vibration Sensor, Temperature Sensor, Current Sensor, RFID Reader, Camera |
+| Communication Protocols | MQTT, HTTP, REST APIs |
+| Data Visualization | Recharts, Real-Time Dashboard Components |
 
-| Category              | Technologies                               |
-| --------------------- | ------------------------------------------ |
-| Frontend              | React.js, Tailwind CSS, Recharts           |
-| Backend               | Python, FastAPI                            |
-| Database              | PostgreSQL                                 |
-| Machine Learning      | Python, Scikit-learn, TensorFlow / PyTorch |
-| Generative AI and RAG | LLMs, LangChain, Vector Database           |
-| Computer Vision       | OpenCV, YOLO / CNN                         |
-| IoT Hardware          | ESP32, Sensors, RFID Reader, Camera        |
-| Communication         | MQTT, HTTP, REST APIs                      |
-| Data Visualization    | Recharts, Real-Time Dashboard Components   |
+## 5. Tools Used
 
-\</div>
+| Tool | Purpose |
+|---|---|
+| Visual Studio Code | Development environment |
+| Git and GitHub | Version control and project collaboration |
+| Figma | UI/UX design and prototyping |
+| Postman | Backend API testing |
+| Arduino IDE | ESP32 programming and hardware integration |
+| MQTT Explorer | IoT communication and message monitoring |
+| Jupyter Notebook | Machine learning experimentation |
+| pgAdmin | PostgreSQL database management |
 
-## Tools Used
-
-| Tool               | Purpose                           |
-| ------------------ | --------------------------------- |
-| Visual Studio Code | Development environment           |
-| Git and GitHub     | Version control and collaboration |
-| Figma              | UI/UX design and prototyping      |
-| Postman            | Backend API testing               |
-| Arduino IDE        | ESP32 programming                 |
-| MQTT Explorer      | IoT message monitoring            |
-| Jupyter Notebook   | ML experimentation                |
-| pgAdmin            | PostgreSQL database management    |
-
-## Team Members
-
-\<div align="center">
+## 6. Team Members
 
 ### Team MindSparks
 
-\</div>
-
-| Name                 | Roll Number  | Responsibility                                       |
-| -------------------- | ------------ | ---------------------------------------------------- |
-| JHANANISHRI B        | 7376242AD192 | Team Lead, System Architecture and AI Integration    |
-| AKALYA S             | 7376242AD113 | Frontend Development and Dashboard Implementation    |
-| SHARMILA M           | 7376242CB152 | Backend Development and Database Management          |
+| Name | Roll Number | Responsibility |
+|---|---|---|
+| JHANANISHRI B | 7376242AD192 | Team Lead, System Architecture and AI Integration |
+| AKALYA S | 7376242AD113 | Frontend Development and Dashboard Implementation |
+| SHARMILA M | 7376242CB152 | Backend Development and Database Management |
 | TABITHA MERIN CLITUS | 7376242CB156 | IoT Hardware Integration and Sensor Data Acquisition |
-| SUBHIKSHA KODIBASS   | 7376241CS415 | Computer Vision and Fabric Defect Detection          |
-| YUVASHRI M           | 7376241CS476 | Machine Learning, RAG Integration and Testing        |
+| SUBHIKSHA KODIBASS | 7376241CS415 | Computer Vision and Fabric Defect Detection |
+| YUVASHRI M | 7376241CS476 | Machine Learning, RAG Integration and Testing |
 
-## How to Run
+## 7. How to Run
 
 The project is currently in the development and implementation planning stage. Detailed setup instructions will be added as the frontend, backend, AI modules and hardware components are implemented.
 
-```bash
-# Clone the repository
-git clone <your-github-repository-url>
-
-# Navigate into the project
-cd <your-project-folder>
-
-# Setup instructions will be added during implementation
-```
-
-**Current Status:** To be added.
+**Setup instructions: To be added.**
 
 ---
-
-\<div align="center">
 
 ### Team MindSparks
 
 **Reimagining Textile Manufacturing Through Intelligent Technology**
 
-\<sub>AI • IoT • Computer Vision • Smart Manufacturing • Digital Collaboration\</sub>
-
-\</div>
+![AI](https://img.shields.io/badge/AI-Intelligence-blue?style=flat-square)
+![IoT](https://img.shields.io/badge/IoT-Connectivity-green?style=flat-square)
+![CV](https://img.shields.io/badge/Computer_Vision-purple?style=flat-square)
+![Smart Manufacturing](https://img.shields.io/badge/Smart_Manufacturing-orange?style=flat-square)
