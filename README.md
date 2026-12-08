@@ -1,23 +1,21 @@
-# IoT-Enabled AI-Powered Smart Apparel Design, Production and Consumer Experience System
+<div align="center">
 
-\<div align="center">
+  <img src="https://img.shields.io/badge/AI-Powered-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/IoT-Enabled-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Industry-4.0-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Textile-Innovation-purple?style=for-the-badge" />
 
-&#x20; \<img src="[https://img.shields.io/badge/AI-Powered-blue?style=for-the-badge](https://img.shields.io/badge/AI-Powered-blue?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/IoT-Enabled-green?style=for-the-badge](https://img.shields.io/badge/IoT-Enabled-green?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Industry-4.0-orange?style=for-the-badge](https://img.shields.io/badge/Industry-4.0-orange?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Textile-Innovation-purple?style=for-the-badge](https://img.shields.io/badge/Textile-Innovation-purple?style=for-the-badge)" />
+  <h3>Connecting Textile Manufacturing with AI, IoT and Intelligent Automation</h3>
 
-&#x20; \<h3>Connecting Textile Manufacturing with AI, IoT and Intelligent Automation\</h3>
+  <p>
+    An integrated digital platform for textile manufacturers, buyers, designers and consumers.
+  </p>
 
-&#x20; \<p>
-&#x20;   An integrated digital platform for textile manufacturers, buyers, designers and consumers.
-&#x20; \</p>
+  <img src="https://img.shields.io/badge/Status-In%20Development-yellow?style=flat-square" />
+  <img src="https://img.shields.io/badge/Domain-Textile%20Technology-8A2BE2?style=flat-square" />
+  <img src="https://img.shields.io/badge/Team-MindSparks-blue?style=flat-square" />
 
-&#x20; \<img src="[https://img.shields.io/badge/Status-In%20Development-yellow?style=flat-square](https://img.shields.io/badge/Status-In%20Development-yellow?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Domain-Textile%20Technology-8A2BE2?style=flat-square](https://img.shields.io/badge/Domain-Textile%20Technology-8A2BE2?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Team-MindSparks-blue?style=flat-square](https://img.shields.io/badge/Team-MindSparks-blue?style=flat-square)" />
-
-\</div>
+</div>
 
 ---
 
